@@ -22,5 +22,5 @@ jobs:
       release-message: "${{ github.event.inputs.release-message }}"
       environment-name: k8s
       archive-kind: tar.gz
-      runs-on: ghr-deploy-podman-container-labda-test
+      runs-on: ubuntu-latest
       continue-error: false
